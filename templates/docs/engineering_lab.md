@@ -1,4 +1,5 @@
 # Engineering Lab Template
+
 *Engineering labs contain a wide variety of information when completed well. What is contained below is an attempt to sort this information into categories such that documentation can be conducted easier and information stored for future use. This is for the interest of iteration, improvement, and communication across the department.*
 ---
 ## Lab Template
