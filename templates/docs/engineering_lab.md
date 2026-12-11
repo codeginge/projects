@@ -5,16 +5,13 @@
 ## Lab Template
 1. goal
 1. timeline
-    1. end date
     1. checkpoints
-        1. date of checkpoint
-        1. desired outcome
-        1. rubric
-        1. location in design process
-            1. visual of the current stage or stages of design
-            1. expectation of effort of each stage
-        1. expected student documentation
-        1. expected project outcomes or capabilities
+        1. checkpoint
+            1. date
+            1. stage/stages of design process
+            1. required documentation
+            1. required outcome rubric
+    1. test date
 1. constraints
     1. items available
     1. tools allowed
