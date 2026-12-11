@@ -11,7 +11,7 @@
         1. desired outcome
         1. rubric
         1. location in design process
-            1. visual of the current stage or stages of design process we are in
+            1. visual of the current stage or stages of design
             1. expectation of effort of each stage
         1. expected student documentation
         1. expected project outcomes or capabilities
