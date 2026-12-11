@@ -16,14 +16,14 @@
         1. expected student documentation
         1. expected project outcomes or capabilities
 1. constraints
-    1. items avaliable
+    1. items available
     1. tools allowed
     1. workspace requirements
     1. storage requirements
     1. project specific requirements
 1. testing
     1. area
-    1. apperatus
+    1. test setup
     1. measured variables
     1. scoring equation 
     1. performance expectations
